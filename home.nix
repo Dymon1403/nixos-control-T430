@@ -52,7 +52,6 @@
     };
   };
 
-
    programs.bash = {
     enable = true;
 
