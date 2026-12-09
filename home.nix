@@ -22,7 +22,6 @@
 
     wget
 
-
     nftables
     openssl
 
