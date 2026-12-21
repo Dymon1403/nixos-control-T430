@@ -115,7 +115,6 @@
   # Firmware
   # ============================================
 
-
   hardware.enableRedistributableFirmware = true;
 
   # ============================================
